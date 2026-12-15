@@ -3,9 +3,9 @@ import type { ComponentProps } from "react";
 import { cn } from "@/lib/utils";
 
 const SIZES = {
-  display: "text-4xl leading-[1.1] font-extrabold sm:text-5xl lg:text-6xl",
-  xl: "text-3xl leading-tight font-bold sm:text-4xl",
-  lg: "text-2xl leading-tight font-bold sm:text-3xl",
+  display: "text-4xl leading-[1.08] font-medium sm:text-5xl lg:text-6xl",
+  xl: "text-3xl leading-tight font-medium sm:text-4xl lg:text-[2.6rem]",
+  lg: "text-2xl leading-tight font-medium sm:text-3xl",
   md: "text-xl leading-snug font-semibold",
   sm: "text-lg leading-snug font-semibold",
 } as const;
@@ -56,12 +56,15 @@ export function SectionHeading({
       )}
     >
       {eyebrow ? (
-        <p className="text-sm font-semibold tracking-wider text-highlight uppercase">{eyebrow}</p>
+        <p className="inline-flex items-center gap-2 text-sm font-semibold tracking-wide text-highlight">
+          <span aria-hidden="true" className="size-1.5 rounded-full bg-highlight/70" />
+          {eyebrow}
+        </p>
       ) : null}
       <Heading level={level} id={id}>
         {title}
       </Heading>
-      {subtitle ? <p className="text-lg text-muted-foreground">{subtitle}</p> : null}
+      {subtitle ? <p className="text-lg leading-relaxed text-muted-foreground">{subtitle}</p> : null}
     </div>
   );
 }

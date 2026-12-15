@@ -1,6 +1,22 @@
 [
-  { "value": "10+", "label": "Years of experience", "sample": true },
-  { "value": "2,500+", "label": "Happy customers", "sample": true },
-  { "value": "4.8/5", "label": "Average rating", "sample": true },
-  { "value": "7 days", "label": "Booking window", "sample": true }
+  {
+    "value": "12,000+",
+    "label": "Happy smiles since 2012",
+    "sample": true
+  },
+  {
+    "value": "4.9 ★",
+    "label": "Average patient rating",
+    "sample": true
+  },
+  {
+    "value": "98%",
+    "label": "Single-sitting root canals",
+    "sample": true
+  },
+  {
+    "value": "20 min",
+    "label": "Average waiting time",
+    "sample": true
+  }
 ]

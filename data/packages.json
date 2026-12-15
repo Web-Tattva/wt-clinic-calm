@@ -1,0 +1,48 @@
+[
+  {
+    "slug": "smile-care-plan",
+    "name": "Smile Care Plan",
+    "description": "Yearly prevention for one person: stay ahead of problems instead of treating them.",
+    "price": 2999,
+    "period": "per year",
+    "features": [
+      "2 check-ups with scaling & polishing",
+      "2 digital X-rays",
+      "15% off all treatments",
+      "Priority evening slots"
+    ],
+    "highlighted": false,
+    "service": "checkup-cleaning"
+  },
+  {
+    "slug": "bright-smile",
+    "name": "Bright Smile",
+    "description": "Our complete whitening course with a take-home kit to keep the result.",
+    "price": 9999,
+    "period": "one time",
+    "features": [
+      "Shade consultation",
+      "In-clinic whitening session",
+      "Custom take-home whitening trays",
+      "Follow-up shade check after 4 weeks"
+    ],
+    "highlighted": true,
+    "service": "teeth-whitening",
+    "note": "Suitable for natural teeth; we check first."
+  },
+  {
+    "slug": "family-care-plan",
+    "name": "Family Care Plan",
+    "description": "Yearly check-ups for up to 4 family members, children included.",
+    "price": 7499,
+    "period": "per year",
+    "features": [
+      "2 check-ups per member",
+      "Fluoride varnish for children",
+      "20% off all treatments",
+      "One emergency visit included"
+    ],
+    "highlighted": false,
+    "service": "kids-dentistry"
+  }
+]

@@ -1,5 +1,139 @@
 [
-  { "name": "Asha Patil", "role": "Founder", "bio": "Started the business in 2015 and still leads every new project.", "sample": true },
-  { "name": "Rahul Deshmukh", "role": "Operations lead", "bio": "Makes sure every visit happens on time and to standard.", "sample": true },
-  { "name": "Neha Kulkarni", "role": "Customer care", "bio": "Your first point of contact for bookings and questions.", "sample": true }
+  {
+    "slug": "dr-ananya-rao",
+    "name": "Dr. Ananya Rao",
+    "role": "Lead dentist & prosthodontist",
+    "qualifications": "BDS, MDS (Prosthodontics)",
+    "experience": "14 years",
+    "languages": [
+      "English",
+      "Hindi",
+      "Kannada"
+    ],
+    "specialties": [
+      "Implants",
+      "Crowns & veneers",
+      "Smile design"
+    ],
+    "services": [
+      "checkup-cleaning",
+      "teeth-whitening",
+      "dental-implants",
+      "crowns-veneers"
+    ],
+    "bio": [
+      "Dr. Ananya founded the studio to make dental visits feel calm and unhurried. She plans implant and smile-design cases with patients, step by step, before any treatment starts.",
+      "Outside the clinic she teaches prosthodontics workshops and practises yoga."
+    ],
+    "image": {
+      "src": "/images/team/team-1.webp",
+      "alt": "Dentist in a mask and scrub cap in the clinic",
+      "width": 800,
+      "height": 1000
+    },
+    "featured": true,
+    "sample": true
+  },
+  {
+    "slug": "dr-karthik-menon",
+    "name": "Dr. Karthik Menon",
+    "role": "Orthodontist",
+    "qualifications": "BDS, MDS (Orthodontics)",
+    "experience": "10 years",
+    "languages": [
+      "English",
+      "Malayalam",
+      "Tamil"
+    ],
+    "specialties": [
+      "Clear aligners",
+      "Braces",
+      "Adult orthodontics"
+    ],
+    "services": [
+      "checkup-cleaning",
+      "clear-aligners",
+      "braces"
+    ],
+    "bio": [
+      "Dr. Karthik straightens smiles for teenagers and adults with aligners and braces. He likes to show patients a 3D preview of their result before they commit.",
+      "He believes a good orthodontic plan is one the patient fully understands."
+    ],
+    "image": {
+      "src": "/images/team/team-2.webp",
+      "alt": "Orthodontist with loupes and a mask treating a patient",
+      "width": 800,
+      "height": 1000
+    },
+    "featured": true,
+    "sample": true
+  },
+  {
+    "slug": "dr-sneha-kulkarni",
+    "name": "Dr. Sneha Kulkarni",
+    "role": "Paediatric dentist",
+    "qualifications": "BDS, MDS (Pedodontics)",
+    "experience": "9 years",
+    "languages": [
+      "English",
+      "Hindi",
+      "Marathi"
+    ],
+    "specialties": [
+      "Children's dentistry",
+      "Preventive care",
+      "Anxious patients"
+    ],
+    "services": [
+      "checkup-cleaning",
+      "kids-dentistry",
+      "teeth-whitening"
+    ],
+    "bio": [
+      "Dr. Sneha turns first dental visits into something children look forward to. Her appointments start with a tour of the 'magic chair' and a lot of questions answered.",
+      "She also sees anxious adults who prefer a slower, gentler pace."
+    ],
+    "image": {
+      "src": "/images/team/team-3.webp",
+      "alt": "Dentist in blue scrubs holding a mirror for a patient",
+      "width": 800,
+      "height": 1000
+    },
+    "featured": true,
+    "sample": true
+  },
+  {
+    "slug": "dr-imran-shaikh",
+    "name": "Dr. Imran Shaikh",
+    "role": "Endodontist",
+    "qualifications": "BDS, MDS (Conservative Dentistry & Endodontics)",
+    "experience": "11 years",
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "specialties": [
+      "Root canal treatment",
+      "Re-treatments",
+      "Tooth-coloured fillings"
+    ],
+    "services": [
+      "checkup-cleaning",
+      "root-canal",
+      "crowns-veneers"
+    ],
+    "bio": [
+      "Dr. Imran focuses on saving natural teeth. Most of his root canal treatments are completed in a single, comfortable sitting.",
+      "He is known for clear explanations and a very light touch."
+    ],
+    "image": {
+      "src": "/images/team/team-4.webp",
+      "alt": "Dentist in a surgical mask and cap at work",
+      "width": 800,
+      "height": 1000
+    },
+    "featured": true,
+    "sample": true
+  }
 ]

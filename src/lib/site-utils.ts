@@ -6,6 +6,7 @@
  */
 import type { Day, Site, UiStrings } from "./schema";
 import { DAYS } from "./schema";
+import { formatMoney } from "./format";
 import { fillTemplate } from "./template";
 
 /** "+91 98765 43210" -> "tel:+919876543210" */
@@ -70,3 +71,14 @@ export function hoursRows(site: Site, ui: UiStrings): HoursRow[] {
   });
 }
 
+/** "From ₹1,500" / "₹1,500", or undefined when the service has no price. */
+export function servicePrice(site: Site, service: { price?: number; priceFrom: boolean }): string | undefined {
+  if (service.price === undefined) return undefined;
+  const amount = formatMoney(service.price, site.locale, site.currency);
+  return service.priceFrom ? `${site.ui.services.from} ${amount}` : amount;
+}
+
+/** "45 min" from ui.services.duration ("{minutes} min"). */
+export function durationLabel(site: Site, minutes: number): string {
+  return fillTemplate(site.ui.services.duration, { minutes: String(minutes) });
+}

@@ -93,15 +93,24 @@ export function breadcrumbJsonLd(site: Site, items: { name: string; path: string
   };
 }
 
-export function serviceJsonLd(site: Site, service: Service): JsonLdObject {
+/** Service JSON-LD. Pass `area` for generated service x area pages. */
+export function serviceJsonLd(
+  site: Site,
+  service: Service,
+  options: { path?: string; area?: string; name?: string } = {},
+): JsonLdObject {
+  const city = site.contact.address.city;
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: service.title,
+    name: options.name ?? service.title,
+    serviceType: service.title,
     description: service.summary,
-    url: absoluteUrl(site, `/services/${service.slug}`),
+    url: absoluteUrl(site, options.path ?? `/services/${service.slug}`),
     provider: { "@id": businessId(site) },
-    areaServed: { "@type": "City", name: site.contact.address.city },
+    areaServed: options.area
+      ? { "@type": "Place", name: `${options.area}, ${city}` }
+      : { "@type": "City", name: city },
   };
 }
 

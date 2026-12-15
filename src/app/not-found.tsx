@@ -12,7 +12,7 @@ export default async function NotFound() {
   const ui = await getUi();
   return (
     <Container size="narrow" className="flex flex-col items-center gap-5 py-section text-center">
-      <p className="font-heading text-6xl font-extrabold text-highlight">{ui.notFound.code}</p>
+      <p className="font-heading text-6xl font-semibold text-highlight">{ui.notFound.code}</p>
       <Heading level={1} size="xl">
         {ui.notFound.title}
       </Heading>

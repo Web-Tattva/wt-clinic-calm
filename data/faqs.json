@@ -1,7 +1,64 @@
 [
-  { "question": "Which areas do you serve?", "answer": "We serve all of Pune and nearby areas. Message us your location and we will confirm availability." },
-  { "question": "How do I book?", "answer": "Call us, send a WhatsApp message or use the contact form. We will confirm a time slot that suits you." },
-  { "question": "How much does it cost?", "answer": "Prices depend on the service. You always get a clear quote before any work starts, with no hidden charges." },
-  { "question": "Which payment methods do you accept?", "answer": "We accept UPI, cards, bank transfer and cash." },
-  { "question": "Can I reschedule?", "answer": "Yes. Let us know at least a few hours in advance and we will find a new slot." }
+  {
+    "question": "Does treatment hurt?",
+    "answer": "Most treatments are comfortable. We use effective local anaesthesia, take our time and agree a 'stop' signal with you before we start. If you feel anything, we pause.",
+    "services": [
+      "root-canal",
+      "checkup-cleaning"
+    ]
+  },
+  {
+    "question": "How does online booking work?",
+    "answer": "Choose a treatment, a specialist (or 'any available'), a date and a time, then add your details. We confirm by phone or WhatsApp within working hours. You pay at the clinic, not online."
+  },
+  {
+    "question": "Can I reschedule or cancel?",
+    "answer": "Yes, free of charge. Just call or WhatsApp us at least 4 hours before your appointment."
+  },
+  {
+    "question": "Do you accept insurance?",
+    "answer": "We offer cashless treatment with selected insurers and TPAs and provide itemised bills for reimbursement claims. Bring your policy card and ID to your visit."
+  },
+  {
+    "question": "Is EMI available?",
+    "answer": "Yes, no-cost EMI is available on treatment plans above ₹20,000 through our finance partners, subject to approval.",
+    "services": [
+      "dental-implants",
+      "clear-aligners",
+      "braces"
+    ]
+  },
+  {
+    "question": "How long does whitening last?",
+    "answer": "Usually one to three years, depending on diet and habits. Tea, coffee and smoking stain faster. The take-home kit helps you top up.",
+    "services": [
+      "teeth-whitening"
+    ]
+  },
+  {
+    "question": "When should my child first see a dentist?",
+    "answer": "By their first birthday or when the first tooth appears. Early visits are short and gentle, and help children feel at home in the chair.",
+    "services": [
+      "kids-dentistry"
+    ]
+  },
+  {
+    "question": "Are aligners as effective as braces?",
+    "answer": "For many mild to moderate cases, yes. Complex bites may still be better treated with braces. We tell you honestly after the consultation and scan.",
+    "services": [
+      "clear-aligners",
+      "braces"
+    ]
+  },
+  {
+    "question": "Are your instruments sterilised?",
+    "answer": "Every instrument is cleaned, sterilised in a Class B autoclave and sealed in a pouch that we open in front of you. Disposables are single use."
+  },
+  {
+    "question": "How long does an implant take?",
+    "answer": "Placement takes about an hour. The implant then needs 2 to 4 months to bond with the bone before the final crown is fitted. You get a temporary tooth meanwhile where possible.",
+    "services": [
+      "dental-implants"
+    ]
+  }
 ]

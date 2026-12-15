@@ -1,5 +1,62 @@
 [
-  { "name": "Priya S.", "location": "Kothrud", "quote": "On time, polite and the price was exactly what they quoted. Highly recommended.", "rating": 5, "sample": true },
-  { "name": "Amit K.", "location": "Baner", "quote": "Booked on WhatsApp in the morning and the job was done the same afternoon.", "rating": 5, "sample": true },
-  { "name": "Sneha R.", "location": "Viman Nagar", "quote": "Clear explanations and great follow-up. We have signed up for the annual plan.", "rating": 4, "sample": true }
+  {
+    "name": "Priya S.",
+    "location": "Indiranagar",
+    "quote": "I've avoided dentists for years. Dr. Ananya explained everything before touching a single tooth, and the cleaning was genuinely painless. The clinic feels more like a spa.",
+    "rating": 5,
+    "service": "checkup-cleaning",
+    "staff": "dr-ananya-rao",
+    "date": "Nov 2026",
+    "sample": true
+  },
+  {
+    "name": "Rahul M.",
+    "location": "HSR Layout",
+    "quote": "Booked online in two minutes, got an evening slot the same week. Root canal done in one sitting and I was back at work the next morning.",
+    "rating": 5,
+    "service": "root-canal",
+    "staff": "dr-imran-shaikh",
+    "date": "Oct 2026",
+    "sample": true
+  },
+  {
+    "name": "Ayesha K.",
+    "location": "Koramangala",
+    "quote": "My daughter actually asks when she can go back. Dr. Sneha gave her a tour of the chair and let her hold the mirror. No tears at all.",
+    "rating": 5,
+    "service": "kids-dentistry",
+    "staff": "dr-sneha-kulkarni",
+    "date": "Oct 2026",
+    "sample": true
+  },
+  {
+    "name": "Vikram P.",
+    "location": "Domlur",
+    "quote": "The 3D preview of my aligner plan sold me. Clear pricing, no pressure, and check-ins that fit around my office hours.",
+    "rating": 5,
+    "service": "clear-aligners",
+    "staff": "dr-karthik-menon",
+    "date": "Sep 2026",
+    "sample": true
+  },
+  {
+    "name": "Meera N.",
+    "location": "Indiranagar",
+    "quote": "Two shades whiter after one session and no sensitivity the next day. They checked my old fillings first and were honest about what would and wouldn't change.",
+    "rating": 4,
+    "service": "teeth-whitening",
+    "staff": "dr-ananya-rao",
+    "date": "Aug 2026",
+    "sample": true
+  },
+  {
+    "name": "Suresh R.",
+    "location": "Whitefield",
+    "quote": "Got an implant after losing a molar. Every step and every rupee was explained upfront. Calm, kind team.",
+    "rating": 5,
+    "service": "dental-implants",
+    "staff": "dr-ananya-rao",
+    "date": "Jul 2026",
+    "sample": true
+  }
 ]

@@ -12,16 +12,22 @@ import { join } from "node:path";
 
 import { z } from "zod";
 
-import { STATIC_ROUTES } from "../src/lib/routes";
+import { postPath, servicePath, STATIC_ROUTES, teamPath } from "../src/lib/routes";
 import {
+  availabilitySchema,
   faqsSchema,
   gallerySchema,
   legalSchema,
+  packagesSchema,
+  paymentsSchema,
+  postsSchema,
+  processSchema,
   servicesSchema,
   siteSchema,
   statsSchema,
   teamSchema,
   testimonialsSchema,
+  trustBadgesSchema,
   type ImageData,
 } from "../src/lib/schema";
 import { fillTemplate } from "../src/lib/template";
@@ -57,8 +63,14 @@ const services = load("data/services.json", servicesSchema);
 const team = load("data/team.json", teamSchema);
 const testimonials = load("data/testimonials.json", testimonialsSchema);
 const faqs = load("data/faqs.json", faqsSchema);
-const gallery = load("data/gallery.json", gallerySchema);
 const stats = load("data/stats.json", statsSchema);
+const badges = load("data/trust-badges.json", trustBadgesSchema);
+const process_ = load("data/process.json", processSchema);
+const packages = load("data/packages.json", packagesSchema);
+const payments = load("data/payments.json", paymentsSchema);
+const gallery = load("data/gallery.json", gallerySchema);
+const availability = load("data/availability.json", availabilitySchema);
+const posts = load("data/posts.json", postsSchema);
 
 function duplicates(values: string[]): string[] {
   return [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
@@ -71,28 +83,73 @@ function checkImage(file: string, image: ImageData | undefined) {
   }
 }
 
-if (site && legal && services && team && testimonials && faqs && gallery && stats) {
+if (
+  site && legal && services && team && testimonials && faqs && stats && badges && process_ &&
+  packages && payments && gallery && availability && posts
+) {
   const live = !site.demoBadge.enabled;
 
   // Slugs and uniqueness
-  for (const slug of duplicates(services.map((s) => s.slug))) {
-    errors.push(`data/services.json: duplicate slug "${slug}"`);
-  }
-  for (const slug of duplicates(legal.pages.map((p) => p.slug))) {
-    errors.push(`content/legal.json: duplicate slug "${slug}"`);
-  }
-  for (const src of duplicates(gallery.map((g) => g.src))) {
-    warnings.push(`data/gallery.json: image used twice "${src}"`);
-  }
+  const unique = (file: string, slugs: string[]) => {
+    for (const slug of duplicates(slugs)) errors.push(`${file}: duplicate slug "${slug}"`);
+  };
+  unique("data/services.json", services.map((s) => s.slug));
+  unique("data/team.json", team.map((t) => t.slug));
+  unique("data/packages.json", packages.map((p) => p.slug));
+  unique("data/gallery.json", gallery.map((g) => g.slug));
+  unique("data/posts.json", posts.map((p) => p.slug));
+  unique("content/legal.json", legal.pages.map((p) => p.slug));
   for (const q of duplicates(faqs.map((f) => f.question))) {
     errors.push(`data/faqs.json: duplicate question "${q}"`);
+  }
+
+  // Cross-references between data files
+  const serviceSlugs = new Set(services.map((s) => s.slug));
+  const teamSlugs = new Set(team.map((t) => t.slug));
+  const ref = (file: string, kind: "service" | "team member", value: string | undefined) => {
+    if (value === undefined) return;
+    const known = kind === "service" ? serviceSlugs : teamSlugs;
+    if (!known.has(value)) errors.push(`${file}: unknown ${kind} slug "${value}"`);
+  };
+  team.forEach((t) => t.services.forEach((s) => ref(`data/team.json (${t.slug}).services`, "service", s)));
+  testimonials.forEach((t) => {
+    ref(`data/testimonials.json (${t.name})`, "service", t.service);
+    ref(`data/testimonials.json (${t.name})`, "team member", t.staff);
+  });
+  faqs.forEach((f) => f.services?.forEach((s) => ref(`data/faqs.json ("${f.question}")`, "service", s)));
+  packages.forEach((p) => ref(`data/packages.json (${p.slug})`, "service", p.service));
+  gallery.forEach((g) => ref(`data/gallery.json (${g.slug})`, "service", g.service));
+  posts.forEach((p) => {
+    ref(`data/posts.json (${p.slug}).author`, "team member", p.author);
+    p.services.forEach((s) => ref(`data/posts.json (${p.slug}).services`, "service", s));
+  });
+
+  // Booking: every bookable service needs someone who can do it and who has shifts
+  availability.staff.forEach((a) => ref("data/availability.json staff", "team member", a.staff));
+  for (const s of services.filter((x) => x.bookable)) {
+    const people = team.filter((t) => t.services.includes(s.slug));
+    if (people.length === 0) {
+      errors.push(`data/services.json (${s.slug}): bookable, but no team member lists it in data/team.json services`);
+    } else if (!people.some((p) => availability.staff.some((a) => a.staff === p.slug))) {
+      errors.push(`data/services.json (${s.slug}): bookable, but none of its team members has shifts in data/availability.json`);
+    }
+  }
+  for (const a of availability.staff) {
+    for (const [i, shift] of a.shifts.entries()) {
+      if (shift.start >= shift.end) errors.push(`data/availability.json (${a.staff}).shifts[${i}]: start must be before end`);
+    }
+    for (const [i, br] of a.breaks.entries()) {
+      if (br.start >= br.end) errors.push(`data/availability.json (${a.staff}).breaks[${i}]: start must be before end`);
+    }
   }
 
   // Internal links must point at real pages
   const enabledLegal = legal.pages.filter((p) => site.compliance.legalPages[p.key]);
   const knownRoutes = new Set<string>([
     ...STATIC_ROUTES,
-    ...services.map((s) => `/services/${s.slug}`),
+    ...services.map((s) => servicePath(s.slug)),
+    ...team.map((t) => teamPath(t.slug)),
+    ...posts.map((p) => postPath(p.slug)),
     ...enabledLegal.map((p) => `/legal/${p.slug}`),
   ]);
   const normalize = (href: string) => {
@@ -107,8 +164,10 @@ if (site && legal && services && team && testimonials && faqs && gallery && stat
     ...(site.pages.home.hero.secondaryCta
       ? [["pages.home.hero.secondaryCta", site.pages.home.hero.secondaryCta.href] as const]
       : []),
-    ["pages.home.cta.primary", site.pages.home.cta.primary.href] as const,
-    ...(site.pages.home.cta.secondary ? [["pages.home.cta.secondary", site.pages.home.cta.secondary.href] as const] : []),
+    ...(site.blocks.about.link ? [["blocks.about.link", site.blocks.about.link.href] as const] : []),
+    ["blocks.cta.primary", site.blocks.cta.primary.href] as const,
+    ...(site.blocks.cta.secondary ? [["blocks.cta.secondary", site.blocks.cta.secondary.href] as const] : []),
+    ...(site.pages.reviews.writeReview ? [["pages.reviews.writeReview", site.pages.reviews.writeReview.href] as const] : []),
   ];
   for (const [where, href] of links) {
     if (href.startsWith("/") && !knownRoutes.has(normalize(href))) {
@@ -152,10 +211,19 @@ if (site && legal && services && team && testimonials && faqs && gallery && stat
   // Images exist in /public
   checkImage("content/site.json business.logo", site.business.logo);
   checkImage("content/site.json pages.home.hero.image", site.pages.home.hero.image);
-  checkImage("content/site.json pages.about.story.image", site.pages.about.story.image);
+  checkImage("content/site.json blocks.about.image", site.blocks.about.image);
   services.forEach((s) => checkImage(`data/services.json (${s.slug})`, s.image));
-  team.forEach((t) => checkImage(`data/team.json (${t.name})`, t.image));
-  gallery.forEach((g) => checkImage("data/gallery.json", g));
+  team.forEach((t) => checkImage(`data/team.json (${t.slug})`, t.image));
+  posts.forEach((p) => checkImage(`data/posts.json (${p.slug})`, p.image));
+  payments.forEach((p) => checkImage(`data/payments.json (${p.name})`, p.logo));
+  gallery.forEach((g) => {
+    if (g.kind === "photo") {
+      checkImage(`data/gallery.json (${g.slug})`, g.image);
+    } else {
+      checkImage(`data/gallery.json (${g.slug}).before`, g.before);
+      checkImage(`data/gallery.json (${g.slug}).after`, g.after);
+    }
+  });
 
   // Opening hours sanity (closing after midnight, e.g. 18:00-02:00, is allowed but flagged)
   site.contact.hours.forEach((h, i) => {
@@ -183,11 +251,15 @@ if (site && legal && services && team && testimonials && faqs && gallery && stat
     ...testimonials.filter((t) => t.sample).map((t) => `testimonial "${t.name}"`),
     ...team.filter((t) => t.sample).map((t) => `team member "${t.name}"`),
     ...stats.filter((s) => s.sample).map((s) => `stat "${s.label}"`),
+    ...gallery.filter((g) => g.sample).map((g) => `gallery item "${g.title}"`),
+    ...payments.filter((p) => p.sample).map((p) => `payment option "${p.name}"`),
   ];
   const placeholders = [
     site.url.includes("example.com") && "url uses example.com",
     site.contact.email.endsWith("@example.com") && "contact.email uses example.com",
     site.contact.phone.includes("98765 43210") && "contact.phone is the sample number",
+    JSON.stringify(site).includes("919876543210") && "a link still uses the sample number (tel:/WhatsApp)",
+    JSON.stringify(site).includes("(sample)") && "a site.json text still says \"(sample)\" (hero badge, registration...)",
   ].filter(Boolean) as string[];
 
   if (live) {

@@ -1,8 +1,142 @@
 [
-  { "src": "/images/placeholder-gallery-1.webp", "alt": "Sample photo 1", "width": 1200, "height": 900, "caption": "Recent project" },
-  { "src": "/images/placeholder-gallery-2.webp", "alt": "Sample photo 2", "width": 1200, "height": 900, "caption": "Our workspace" },
-  { "src": "/images/placeholder-gallery-3.webp", "alt": "Sample photo 3", "width": 1200, "height": 900, "caption": "Team at work" },
-  { "src": "/images/placeholder-gallery-4.webp", "alt": "Sample photo 4", "width": 1200, "height": 900, "caption": "Before and after" },
-  { "src": "/images/placeholder-gallery-5.webp", "alt": "Sample photo 5", "width": 1200, "height": 900, "caption": "Happy customer" },
-  { "src": "/images/placeholder-gallery-6.webp", "alt": "Sample photo 6", "width": 1200, "height": 900, "caption": "Quality check" }
+  {
+    "kind": "beforeAfter",
+    "slug": "whitening-result",
+    "title": "Whitening in one session",
+    "caption": "Illustrative sample: two shades lighter after one in-clinic session.",
+    "service": "teeth-whitening",
+    "before": {
+      "src": "/images/gallery/result-whitening-before.webp",
+      "alt": "Smile before treatment (sample)",
+      "width": 1200,
+      "height": 900
+    },
+    "after": {
+      "src": "/images/gallery/result-whitening-after.webp",
+      "alt": "Smile after treatment (sample)",
+      "width": 1200,
+      "height": 900
+    },
+    "sample": true
+  },
+  {
+    "kind": "photo",
+    "slug": "treatment-room",
+    "title": "Our treatment rooms",
+    "caption": "Bright, quiet rooms with a view of the trees.",
+    "image": {
+      "src": "/images/gallery/gallery-treatment-room.webp",
+      "alt": "Bright dental treatment room with a chair and plants",
+      "width": 1200,
+      "height": 900
+    },
+    "sample": true
+  },
+  {
+    "kind": "beforeAfter",
+    "slug": "polish-result",
+    "title": "Scaling & polishing",
+    "caption": "Illustrative sample: tartar and surface stains removed.",
+    "service": "checkup-cleaning",
+    "before": {
+      "src": "/images/gallery/result-polish-before.webp",
+      "alt": "Side view of a smile before treatment (sample)",
+      "width": 1200,
+      "height": 900
+    },
+    "after": {
+      "src": "/images/gallery/result-polish-after.webp",
+      "alt": "Side view of a smile after treatment (sample)",
+      "width": 1200,
+      "height": 900
+    },
+    "sample": true
+  },
+  {
+    "kind": "photo",
+    "slug": "digital-scan",
+    "title": "3D scans, no moulds",
+    "caption": "We plan aligners and implants on a 3D scan.",
+    "image": {
+      "src": "/images/gallery/gallery-digital-scan.webp",
+      "alt": "Dentist pointing at a 3D dental scan on a tablet",
+      "width": 1200,
+      "height": 900
+    },
+    "sample": true,
+    "service": "clear-aligners"
+  },
+  {
+    "kind": "photo",
+    "slug": "relaxing-chair",
+    "title": "A calmer chair",
+    "caption": "Soft lighting, music of your choice and blankets on request.",
+    "image": {
+      "src": "/images/gallery/gallery-chair.webp",
+      "alt": "Dental chair in a calm room with a painting on the wall",
+      "width": 1200,
+      "height": 900
+    },
+    "sample": true
+  },
+  {
+    "kind": "beforeAfter",
+    "slug": "bonding-result",
+    "title": "Tooth-coloured bonding",
+    "caption": "Illustrative sample: chipped edges rebuilt in tooth-coloured resin.",
+    "service": "crowns-veneers",
+    "before": {
+      "src": "/images/gallery/result-bonding-before.webp",
+      "alt": "Front teeth before treatment (sample)",
+      "width": 1200,
+      "height": 900
+    },
+    "after": {
+      "src": "/images/gallery/result-bonding-after.webp",
+      "alt": "Front teeth after treatment (sample)",
+      "width": 1200,
+      "height": 900
+    },
+    "sample": true
+  },
+  {
+    "kind": "photo",
+    "slug": "implant-planning",
+    "title": "Implant planning",
+    "caption": "We show you models and scans before any implant treatment.",
+    "image": {
+      "src": "/images/gallery/gallery-implant-model.webp",
+      "alt": "Dental implant model next to natural teeth",
+      "width": 1200,
+      "height": 900
+    },
+    "sample": true,
+    "service": "dental-implants"
+  },
+  {
+    "kind": "photo",
+    "slug": "sterile-care",
+    "title": "Hygiene first",
+    "caption": "Sterilised, sealed instrument kits for every patient.",
+    "image": {
+      "src": "/images/gallery/gallery-hygiene.webp",
+      "alt": "Bamboo toothbrushes in a glass jar beside eucalyptus leaves",
+      "width": 1200,
+      "height": 900
+    },
+    "sample": true
+  },
+  {
+    "kind": "photo",
+    "slug": "bright-room",
+    "title": "Room 2",
+    "caption": "Our second treatment room, ideal for longer appointments.",
+    "image": {
+      "src": "/images/gallery/gallery-bright-room.webp",
+      "alt": "White dental chair next to a large window",
+      "width": 1200,
+      "height": 900
+    },
+    "sample": true
+  }
 ]

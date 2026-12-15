@@ -1,86 +1,198 @@
 {
-  "url": "https://example.com",
+  "url": "https://muskaan-dental.example.com",
   "locale": "en-IN",
+  "currency": "INR",
   "business": {
-    "name": "Sample Business",
-    "legalName": "Sample Business Private Limited",
-    "tagline": "Reliable local service, done right.",
-    "description": "Sample Business is a trusted local service provider in Pune. We help families and businesses with friendly, on-time and fairly priced service.",
-    "category": "general",
-    "foundedYear": 2015,
+    "name": "Muskaan Dental Studio",
+    "legalName": "Muskaan Dental Studio LLP",
+    "tagline": "Gentle dentistry, unhurried care",
+    "description": "A calm, modern dental studio in Indiranagar, Bengaluru. Check-ups, whitening, aligners, root canals, implants and children's dentistry, with clear prices and online booking.",
+    "category": "dentist",
+    "foundedYear": 2012,
     "priceRange": "₹₹"
   },
   "contact": {
     "phone": "+91 98765 43210",
     "whatsapp": "919876543210",
-    "whatsappMessage": "Hi {name}, I found you on your website and would like to know more.",
+    "whatsappMessage": "Hello {name}, I would like to book a dental appointment.",
     "email": "hello@example.com",
     "address": {
-      "street": "Office 101, Sample Plaza, FC Road",
-      "locality": "Shivajinagar",
-      "city": "Pune",
-      "region": "Maharashtra",
-      "postalCode": "411005",
+      "street": "2nd floor, 418 Calm Court, 100 Feet Road",
+      "locality": "Indiranagar",
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "postalCode": "560038",
       "country": "India",
       "countryCode": "IN"
     },
     "geo": {
-      "lat": 18.5308,
-      "lng": 73.8475
+      "lat": 12.9719,
+      "lng": 77.6412
     },
+    "timeZone": "Asia/Kolkata",
     "hours": [
-      { "days": ["Mo", "Tu", "We", "Th", "Fr"], "opens": "09:30", "closes": "19:00" },
-      { "days": ["Sa"], "opens": "10:00", "closes": "16:00" }
+      {
+        "days": [
+          "Mo",
+          "Tu",
+          "We",
+          "Th",
+          "Fr",
+          "Sa"
+        ],
+        "opens": "10:00",
+        "closes": "14:00"
+      },
+      {
+        "days": [
+          "Mo",
+          "Tu",
+          "We",
+          "Th",
+          "Fr"
+        ],
+        "opens": "16:00",
+        "closes": "20:00"
+      },
+      {
+        "days": [
+          "Su"
+        ],
+        "opens": "10:00",
+        "closes": "13:00"
+      }
     ],
-    "hoursNote": "Closed on Sundays and public holidays."
+    "hoursNote": "Dental emergencies on Sundays and holidays: call or WhatsApp us."
   },
   "social": [
-    { "platform": "facebook", "url": "https://www.facebook.com/", "label": "Facebook" },
-    { "platform": "instagram", "url": "https://www.instagram.com/", "label": "Instagram" },
-    { "platform": "youtube", "url": "https://www.youtube.com/", "label": "YouTube" },
-    { "platform": "linkedin", "url": "https://www.linkedin.com/", "label": "LinkedIn" }
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/",
+      "label": "Instagram"
+    },
+    {
+      "platform": "facebook",
+      "url": "https://www.facebook.com/",
+      "label": "Facebook"
+    },
+    {
+      "platform": "google",
+      "url": "https://www.google.com/maps",
+      "label": "Google reviews"
+    }
   ],
-  "youtube": {
-    "channelUrl": "https://www.youtube.com/",
-    "featuredVideoId": "aqz-KE-bpKQ",
-    "featuredVideoTitle": "A short look at how we work"
-  },
   "nav": {
     "main": [
-      { "label": "Home", "href": "/" },
-      { "label": "About", "href": "/about" },
-      { "label": "Services", "href": "/services" },
-      { "label": "Gallery", "href": "/gallery" },
-      { "label": "FAQ", "href": "/faq" },
-      { "label": "Contact", "href": "/contact" }
+      {
+        "label": "Treatments",
+        "href": "/services"
+      },
+      {
+        "label": "Our dentists",
+        "href": "/team"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing"
+      },
+      {
+        "label": "Smile gallery",
+        "href": "/gallery"
+      },
+      {
+        "label": "Reviews",
+        "href": "/reviews"
+      },
+      {
+        "label": "Blog",
+        "href": "/blog"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
     ],
-    "cta": { "label": "Book a visit", "href": "/contact" }
+    "cta": {
+      "label": "Book appointment",
+      "href": "/book"
+    }
   },
   "footer": {
-    "about": "Friendly, reliable local service in Pune since 2015. Call or WhatsApp us any working day.",
+    "about": "Gentle, unhurried dentistry in the heart of Indiranagar. Clear prices, sterile care and a team that listens.",
     "columns": [
       {
-        "title": "Explore",
+        "title": "Treatments",
         "links": [
-          { "label": "About us", "href": "/about" },
-          { "label": "Services", "href": "/services" },
-          { "label": "Gallery", "href": "/gallery" },
-          { "label": "FAQ", "href": "/faq" },
-          { "label": "Contact", "href": "/contact" }
+          {
+            "label": "Check-up & cleaning",
+            "href": "/services/checkup-cleaning"
+          },
+          {
+            "label": "Teeth whitening",
+            "href": "/services/teeth-whitening"
+          },
+          {
+            "label": "Clear aligners",
+            "href": "/services/clear-aligners"
+          },
+          {
+            "label": "Root canal",
+            "href": "/services/root-canal"
+          },
+          {
+            "label": "Kids' dentistry",
+            "href": "/services/kids-dentistry"
+          }
+        ]
+      },
+      {
+        "title": "Studio",
+        "links": [
+          {
+            "label": "Our dentists",
+            "href": "/team"
+          },
+          {
+            "label": "Pricing & plans",
+            "href": "/pricing"
+          },
+          {
+            "label": "Smile gallery",
+            "href": "/gallery"
+          },
+          {
+            "label": "Patient reviews",
+            "href": "/reviews"
+          },
+          {
+            "label": "FAQ",
+            "href": "/faq"
+          },
+          {
+            "label": "Blog",
+            "href": "/blog"
+          }
         ]
       }
     ],
     "copyright": "© {year} {name}. All rights reserved."
   },
   "seo": {
-    "titleTemplate": "%s | Sample Business",
-    "defaultTitle": "Sample Business | Reliable local service in Pune",
-    "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit.",
-    "keywords": ["local service Pune", "Sample Business", "Pune"],
+    "titleTemplate": "%s | Muskaan Dental Studio",
+    "defaultTitle": "Muskaan Dental Studio | Gentle dentist in Indiranagar",
+    "description": "Calm, gentle dentistry in Indiranagar, Bengaluru. Check-ups, whitening, aligners, root canals, implants and kids' dentistry. Book an appointment online.",
+    "keywords": [
+      "dentist in Indiranagar",
+      "dental clinic Bengaluru",
+      "teeth whitening Bengaluru",
+      "clear aligners Bengaluru",
+      "root canal Indiranagar",
+      "kids dentist Bengaluru"
+    ],
     "noindex": true
   },
   "compliance": {
-    "cookieNotice": true,
+    "cookieNotice": false,
     "legalPages": {
       "privacy": true,
       "terms": true,
@@ -88,17 +200,21 @@
       "shipping": false
     },
     "legalLastUpdated": "2026-12-01",
-    "jurisdiction": "Pune, Maharashtra"
+    "jurisdiction": "Bengaluru, Karnataka",
+    "registration": "Karnataka State Dental Council reg. no. KSDC-00000 (sample)",
+    "beforeAfter": "hidden",
+    "resultsDisclaimer": "Results vary from person to person. Photos marked Sample are illustrations, not patients of this clinic."
   },
   "features": {
     "lite": false,
     "smoothScroll": false,
     "whatsappButton": true,
-    "mobileCallBar": true,
-    "themeToggle": true
+    "stickyBook": true,
+    "themeToggle": false
   },
   "theme": {
-    "defaultMode": "light"
+    "defaultMode": "light",
+    "colorPreset": "aqua"
   },
   "demoBadge": {
     "enabled": true,
@@ -108,168 +224,362 @@
   "forms": {
     "endpoint": ""
   },
+  "blocks": {
+    "about": {
+      "eyebrow": "Welcome",
+      "title": "A dental visit that feels like a deep breath",
+      "paragraphs": [
+        "We built Muskaan Dental Studio for people who feel nervous at the dentist. Appointments are longer, rooms are quiet and bright, and nothing happens without an explanation first.",
+        "Our four specialists work together under one roof, so you rarely need a referral elsewhere."
+      ],
+      "image": {
+        "src": "/images/clinic-waiting-room.webp",
+        "alt": "Calm waiting room with a teal sofa and plants",
+        "width": 1200,
+        "height": 900
+      },
+      "points": [
+        "Specialists under one roof",
+        "Evening and Sunday slots",
+        "Sterile, sealed instrument kits",
+        "Written estimates before treatment"
+      ],
+      "link": {
+        "label": "Meet our dentists",
+        "href": "/team"
+      }
+    },
+    "trustBadges": {
+      "title": "Why patients feel at ease here"
+    },
+    "services": {
+      "eyebrow": "Treatments",
+      "title": "Care for every smile",
+      "subtitle": "From a first check-up to a complete smile makeover, explained clearly and done gently."
+    },
+    "team": {
+      "eyebrow": "Our dentists",
+      "title": "Specialists who take their time",
+      "subtitle": "Four specialists, one calm studio. Choose who you see, or let us match you."
+    },
+    "process": {
+      "eyebrow": "Your visit",
+      "title": "Calm from the first click",
+      "subtitle": "What to expect, step by step."
+    },
+    "packages": {
+      "eyebrow": "Plans",
+      "title": "Simple plans, clear prices",
+      "subtitle": "Save on regular care with a yearly plan, or choose a complete treatment package."
+    },
+    "results": {
+      "eyebrow": "Smile gallery",
+      "title": "Our studio and results",
+      "subtitle": "Before/after photos are hidden by default. Turn them on when you are ready."
+    },
+    "stats": {
+      "title": "Trusted by Bengaluru families"
+    },
+    "reviews": {
+      "eyebrow": "Reviews",
+      "title": "In our patients' words",
+      "subtitle": "Real experiences, gently told."
+    },
+    "payments": {
+      "eyebrow": "Payments & insurance",
+      "title": "Pay the way that suits you"
+    },
+    "hours": {
+      "eyebrow": "Visit us",
+      "title": "Opening hours",
+      "subtitle": "Morning, evening and Sunday slots in Indiranagar."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Questions, answered"
+    },
+    "blog": {
+      "eyebrow": "From the blog",
+      "title": "Gentle advice for healthy smiles"
+    },
+    "cta": {
+      "title": "Ready when you are",
+      "subtitle": "Pick a time that suits you. We'll take care of the rest, gently.",
+      "primary": {
+        "label": "Book an appointment",
+        "href": "/book"
+      },
+      "secondary": {
+        "label": "Call the studio",
+        "href": "tel:+919876543210"
+      }
+    }
+  },
   "pages": {
     "home": {
       "seo": {
-        "title": "Reliable local service in Pune",
-        "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit."
+        "title": "Gentle dentist in Indiranagar, Bengaluru",
+        "description": "Calm, gentle dentistry in Indiranagar. Check-ups, whitening, aligners, root canals, implants and kids' dentistry. Book online in a minute."
       },
+      "sections": [
+        "hero",
+        "trustBadges",
+        "services",
+        "about",
+        "team",
+        "results",
+        "process",
+        "reviews",
+        "packages",
+        "hours",
+        "payments",
+        "faq",
+        "blog",
+        "cta"
+      ],
       "hero": {
-        "eyebrow": "Serving Pune since 2015",
-        "title": "Reliable local service, done right the first time",
-        "subtitle": "Friendly experts, honest prices and on-time visits. Tell us what you need and we will take it from there.",
-        "primaryCta": { "label": "Book a visit", "href": "/contact" },
-        "secondaryCta": { "label": "Our services", "href": "/services" },
-        "highlights": ["Same-week appointments", "Transparent pricing", "Trained, verified staff"],
-        "image": {
-          "src": "/images/placeholder-hero.webp",
-          "alt": "Illustration of our team at work",
-          "width": 1200,
-          "height": 900
-        }
-      },
-      "services": {
-        "eyebrow": "What we do",
-        "title": "Services built around you",
-        "subtitle": "Pick a service to see what is included, or message us for something custom."
-      },
-      "stats": {
-        "title": "Trusted by our neighbours"
-      },
-      "testimonials": {
-        "eyebrow": "Reviews",
-        "title": "What our customers say"
-      },
-      "video": {
-        "eyebrow": "Watch",
-        "title": "See how we work",
-        "subtitle": "A two-minute look behind the scenes."
-      },
-      "faq": {
-        "eyebrow": "FAQ",
-        "title": "Questions, answered"
-      },
-      "cta": {
-        "title": "Ready when you are",
-        "subtitle": "Call, WhatsApp or send a message. We usually reply within an hour on working days.",
-        "primary": { "label": "Contact us", "href": "/contact" },
-        "secondary": { "label": "View services", "href": "/services" }
-      }
-    },
-    "about": {
-      "seo": {
-        "title": "About us",
-        "description": "Meet the team behind Sample Business and learn how we work."
-      },
-      "header": {
-        "title": "About Sample Business",
-        "subtitle": "A small, local team that cares about doing the job properly."
-      },
-      "story": {
-        "title": "Our story",
-        "paragraphs": [
-          "We started in 2015 with one simple promise: turn up on time, explain things clearly and charge a fair price.",
-          "Today our team serves hundreds of homes and businesses across Pune, and most of our new customers come from word of mouth."
+        "eyebrow": "Dental studio · Indiranagar, Bengaluru",
+        "title": "Gentle dentistry, at your own pace",
+        "subtitle": "Unhurried appointments, clear prices and specialists who explain before they treat. Breathe easy, we've got you.",
+        "primaryCta": {
+          "label": "Book an appointment",
+          "href": "/book"
+        },
+        "secondaryCta": {
+          "label": "Explore treatments",
+          "href": "/services"
+        },
+        "highlights": [
+          "Evening & Sunday slots",
+          "Pay at the clinic",
+          "No-cost EMI"
         ],
         "image": {
-          "src": "/images/placeholder-about.webp",
-          "alt": "Our team in the office",
-          "width": 1200,
-          "height": 900
+          "src": "/images/hero-clinic.webp",
+          "alt": "Dentist talking with a relaxed patient in a bright treatment room",
+          "width": 1600,
+          "height": 1100
+        },
+        "badge": {
+          "title": "4.9 rating",
+          "text": "from 1,200+ patients (sample)"
         }
-      },
-      "values": {
-        "eyebrow": "How we work",
-        "title": "What you can expect",
-        "items": [
-          { "icon": "clock", "title": "On time", "description": "We confirm a time slot and keep it." },
-          { "icon": "shield-check", "title": "Honest pricing", "description": "Clear quotes before any work starts." },
-          { "icon": "smile", "title": "Friendly team", "description": "Trained, verified and polite staff." }
-        ]
-      },
-      "team": {
-        "eyebrow": "Team",
-        "title": "The people you will meet"
-      },
-      "stats": {
-        "title": "In numbers"
       }
     },
     "services": {
       "seo": {
-        "title": "Services",
-        "description": "Explore the services offered by Sample Business in Pune."
+        "title": "Dental treatments and prices",
+        "description": "Check-ups, whitening, clear aligners, braces, root canals, implants, crowns and kids' dentistry in Indiranagar, with clear starting prices."
       },
       "header": {
-        "title": "Our services",
-        "subtitle": "Everything we offer, with clear pricing and no surprises."
+        "title": "Treatments",
+        "subtitle": "Every treatment starts with a calm conversation and a clear plan."
       },
+      "sections": [
+        "services",
+        "process",
+        "payments",
+        "faq",
+        "cta"
+      ],
       "detail": {
-        "featuresTitle": "What is included",
-        "ctaTitle": "Interested in this service?",
-        "ctaSubtitle": "Call or WhatsApp us and we will help you book a convenient slot."
+        "sections": [
+          "detail",
+          "team",
+          "results",
+          "reviews",
+          "faq",
+          "cta"
+        ],
+        "featuresTitle": "What's included",
+        "priceNote": "Starting price. Your exact cost is confirmed after the examination, before any treatment.",
+        "ctaTitle": "Book this treatment",
+        "ctaSubtitle": "Choose a time online, or call us and we'll find one together."
       }
+    },
+    "team": {
+      "seo": {
+        "title": "Our dentists",
+        "description": "Meet the specialists at Muskaan Dental Studio: prosthodontics, orthodontics, paediatric dentistry and endodontics under one roof."
+      },
+      "header": {
+        "title": "Our dentists",
+        "subtitle": "Specialists who listen first and treat gently."
+      },
+      "sections": [
+        "team",
+        "trustBadges",
+        "reviews",
+        "cta"
+      ],
+      "detail": {
+        "sections": [
+          "profile",
+          "reviews",
+          "cta"
+        ],
+        "aboutTitle": "About"
+      }
+    },
+    "book": {
+      "seo": {
+        "title": "Book an appointment",
+        "description": "Book a dental appointment online in about a minute. Choose your treatment, dentist, date and time. Pay at the clinic."
+      },
+      "header": {
+        "title": "Book an appointment",
+        "subtitle": "Five gentle steps. We'll confirm by phone or WhatsApp."
+      },
+      "sections": [
+        "booking",
+        "faq"
+      ],
+      "notes": [
+        "Free to reschedule up to 4 hours before",
+        "Pay at the clinic after your visit",
+        "We confirm within working hours"
+      ]
+    },
+    "pricing": {
+      "seo": {
+        "title": "Prices and care plans",
+        "description": "Clear starting prices for every dental treatment in Indiranagar, plus yearly care plans and packages. No hidden costs."
+      },
+      "header": {
+        "title": "Pricing & plans",
+        "subtitle": "Clear starting prices. Your exact cost is always confirmed before treatment."
+      },
+      "sections": [
+        "packages",
+        "priceList",
+        "payments",
+        "faq",
+        "cta"
+      ],
+      "priceList": {
+        "eyebrow": "Price list",
+        "title": "Treatment prices",
+        "subtitle": "Starting prices including consultation for that visit. Taxes as applicable."
+      },
+      "note": "Prices are indicative and confirmed after examination. Lab work and X-rays may be charged separately."
     },
     "gallery": {
       "seo": {
-        "title": "Gallery",
-        "description": "Photos of our recent work and our workplace."
+        "title": "Smile gallery",
+        "description": "See our calm studio in Indiranagar and sample treatment results. Before/after photos are hidden until you choose to see them."
       },
       "header": {
-        "title": "Gallery",
-        "subtitle": "A look at our recent work."
+        "title": "Smile gallery",
+        "subtitle": "Our studio, and results you can choose to see."
+      },
+      "sections": [
+        "galleryGrid",
+        "reviews",
+        "cta"
+      ]
+    },
+    "reviews": {
+      "seo": {
+        "title": "Patient reviews",
+        "description": "What patients say about Muskaan Dental Studio in Indiranagar, Bengaluru."
+      },
+      "header": {
+        "title": "Patient reviews",
+        "subtitle": "Kind words from the people we care for."
+      },
+      "sections": [
+        "reviewSummary",
+        "reviewList",
+        "cta"
+      ],
+      "writeReview": {
+        "label": "Review us on Google",
+        "href": "https://www.google.com/maps"
       }
     },
     "faq": {
       "seo": {
         "title": "Frequently asked questions",
-        "description": "Answers to common questions about our services, pricing and bookings."
+        "description": "Answers about booking, pain, insurance, EMI, whitening, aligners, implants and children's dentistry."
       },
       "header": {
         "title": "Frequently asked questions",
-        "subtitle": "Cannot find your answer? Call or WhatsApp us."
+        "subtitle": "Can't find your question? Call or WhatsApp us."
+      },
+      "sections": [
+        "faqList",
+        "cta"
+      ]
+    },
+    "blog": {
+      "seo": {
+        "title": "Dental care blog",
+        "description": "Gentle, practical advice on brushing, X-rays, children's teeth, aligners and more from our dentists."
+      },
+      "header": {
+        "title": "Blog",
+        "subtitle": "Gentle, practical advice from our dentists."
+      },
+      "sections": [
+        "postList",
+        "cta"
+      ],
+      "post": {
+        "sections": [
+          "post",
+          "services",
+          "cta"
+        ],
+        "disclaimer": "This article is general information, not medical advice. Please see a dentist about your own situation."
       }
     },
     "contact": {
       "seo": {
-        "title": "Contact us",
-        "description": "Call, WhatsApp, email or visit Sample Business in Pune."
+        "title": "Contact and directions",
+        "description": "Find Muskaan Dental Studio on 100 Feet Road, Indiranagar, Bengaluru. Phone, WhatsApp, opening hours and directions."
       },
       "header": {
         "title": "Contact us",
-        "subtitle": "We usually reply within an hour on working days."
+        "subtitle": "We're on 100 Feet Road, Indiranagar. Parking available in the building."
       },
+      "sections": [
+        "contactMain",
+        "map",
+        "faq"
+      ],
       "form": {
         "title": "Send us a message",
-        "subtitle": "Share a few details and we will get back to you."
+        "subtitle": "For appointments, booking online is fastest. For anything else, write to us."
       },
       "info": {
-        "title": "Reach us directly"
+        "title": "Visit or call"
       },
       "map": {
-        "title": "Find us"
+        "eyebrow": "Directions",
+        "title": "Find the studio"
       }
     }
   },
   "ui": {
-    "skipToContent": "Skip to main content",
+    "skipToContent": "Skip to content",
     "home": "Home",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "close": "Close",
     "breadcrumb": "Breadcrumb",
-    "menuTitle": "Menu",
+    "menuTitle": "Main menu",
     "toggleTheme": "Toggle dark mode",
-    "callNow": "Call now",
+    "callNow": "Call",
     "whatsapp": "WhatsApp",
     "whatsappAria": "Chat with us on WhatsApp",
-    "email": "Email us",
+    "email": "Email",
     "getDirections": "Get directions",
     "learnMore": "Learn more",
     "viewAll": "View all",
-    "backToServices": "All services",
+    "backToServices": "All treatments",
     "sampleBadge": "Sample",
     "externalLinkSuffix": "(opens in a new tab)",
+    "stickyBook": "Book appointment",
     "contactInfo": {
       "phone": "Phone",
       "email": "Email",
@@ -285,6 +595,15 @@
       "Fr": "Friday",
       "Sa": "Saturday",
       "Su": "Sunday"
+    },
+    "openNow": {
+      "open": "Open now",
+      "closed": "Closed now",
+      "closesAt": "Closes at {time}",
+      "opensAt": "Opens at {time}",
+      "opensOn": "Opens {day} at {time}",
+      "checking": "Checking hours…",
+      "today": "Today"
     },
     "map": {
       "load": "Show map",
@@ -305,22 +624,22 @@
         "name": "Your name",
         "phone": "Phone number",
         "email": "Email",
-        "service": "Service",
-        "message": "How can we help?",
+        "service": "Treatment",
+        "message": "Your message",
         "consent": "I agree to be contacted about my enquiry and accept the privacy policy."
       },
       "placeholders": {
         "name": "Full name",
         "phone": "+91 98765 43210",
         "email": "you@example.com",
-        "message": "Tell us a little about what you need"
+        "message": "For example: I have sensitivity on one side when I drink cold water"
       },
       "optional": "optional",
       "selectService": "Not sure yet",
       "submit": "Send message",
       "submitting": "Sending…",
       "successTitle": "Thank you!",
-      "successMessage": "Your message has been received. We will get back to you shortly.",
+      "successMessage": "Thank you, your message has reached us. We reply within working hours.",
       "errorMessage": "Something went wrong. Please try again, or call or WhatsApp us.",
       "errors": {
         "required": "This field is required.",
@@ -335,7 +654,8 @@
       "contact": "Contact",
       "legal": "Legal",
       "followUs": "Follow us",
-      "gstin": "GSTIN"
+      "gstin": "GSTIN",
+      "hours": "Hours"
     },
     "legal": {
       "lastUpdated": "Last updated"
@@ -345,6 +665,102 @@
       "title": "Page not found",
       "message": "The page you are looking for does not exist or has moved.",
       "cta": "Back to home"
+    },
+    "services": {
+      "duration": "{minutes} min",
+      "from": "From",
+      "book": "Book",
+      "priceTitle": "Starting price",
+      "durationTitle": "Appointment",
+      "performedBy": "Performed by",
+      "allServices": "All treatments"
+    },
+    "team": {
+      "experience": "Experience",
+      "languages": "Languages",
+      "specialties": "Specialties",
+      "qualifications": "Qualifications",
+      "viewProfile": "View profile",
+      "bookWith": "Book with {name}",
+      "backToTeam": "All dentists",
+      "treatments": "Treatments"
+    },
+    "pricing": {
+      "popular": "Most popular",
+      "choose": "Choose plan",
+      "includes": "Includes",
+      "treatment": "Treatment",
+      "duration": "Time",
+      "price": "Price"
+    },
+    "gallery": {
+      "toggle": "Show before/after photos",
+      "hiddenTitle": "Before/after photo hidden",
+      "hiddenMessage": "Clinical photos are hidden by default. Turn them on with the switch above.",
+      "show": "Show",
+      "sliderLabel": "Drag to compare before and after",
+      "before": "Before",
+      "after": "After",
+      "filterAll": "All",
+      "filterLabel": "Filter by treatment"
+    },
+    "reviews": {
+      "average": "Average rating",
+      "basedOn": "Based on {count} reviews",
+      "starRow": "{count} stars",
+      "service": "Treatment"
+    },
+    "blog": {
+      "readingTime": "{minutes} min read",
+      "by": "By",
+      "readMore": "Read article",
+      "backToBlog": "All articles",
+      "published": "Published",
+      "related": "Related treatments"
+    },
+    "booking": {
+      "steps": [
+        "Treatment",
+        "Dentist",
+        "Date",
+        "Time",
+        "Your details"
+      ],
+      "stepOf": "Step {current} of {total}",
+      "next": "Continue",
+      "back": "Back",
+      "submit": "Request appointment",
+      "submitting": "Booking…",
+      "edit": "Change",
+      "anyStaff": "Any available dentist",
+      "anyStaffNote": "The most slots. We'll match you with the right specialist.",
+      "slotsLeft": "{count} slots",
+      "full": "Full",
+      "closed": "Closed",
+      "noSlots": "No free times on this day. Please pick another date.",
+      "periods": {
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "evening": "Evening"
+      },
+      "labels": {
+        "notes": "Anything we should know?",
+        "firstVisit": "This is my first visit to the studio"
+      },
+      "placeholders": {
+        "notes": "For example: I feel anxious at the dentist, or I have sensitivity on the left side"
+      },
+      "summaryTitle": "Your appointment",
+      "summaryEmpty": "Choose a treatment to begin.",
+      "successTitle": "You're booked in",
+      "successMessage": "Thank you, {name}. We've reserved {date} at {time} and will confirm by phone or WhatsApp shortly.",
+      "referenceLabel": "Reference",
+      "addToCalendar": "Add to calendar",
+      "calendarTitle": "{service} at {name}",
+      "startOver": "Book another appointment",
+      "payAtClinic": "Pay at the clinic after your visit",
+      "previousDays": "Earlier dates",
+      "nextDays": "Later dates"
     }
   }
 }

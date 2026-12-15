@@ -15,23 +15,35 @@
 import { z } from "zod";
 
 import {
+  availabilitySchema,
   faqsSchema,
   gallerySchema,
   legalSchema,
+  packagesSchema,
+  paymentsSchema,
+  postsSchema,
+  processSchema,
   servicesSchema,
   siteSchema,
   statsSchema,
   teamSchema,
   testimonialsSchema,
+  trustBadgesSchema,
+  type Availability,
   type Faq,
   type GalleryItem,
   type LegalKey,
   type LegalPage,
+  type Package,
+  type PaymentOption,
+  type Post,
+  type ProcessStep,
   type Service,
   type Site,
   type Stat,
   type TeamMember,
   type Testimonial,
+  type TrustBadge,
   type UiStrings,
 } from "./schema";
 import { fillTemplate } from "./template";
@@ -73,20 +85,34 @@ const loadTeam = once(async () =>
   parse("data/team.json", teamSchema, (await import("@data/team.json")).default),
 );
 const loadTestimonials = once(async () =>
-  parse(
-    "data/testimonials.json",
-    testimonialsSchema,
-    (await import("@data/testimonials.json")).default,
-  ),
+  parse("data/testimonials.json", testimonialsSchema, (await import("@data/testimonials.json")).default),
 );
 const loadFaqs = once(async () =>
   parse("data/faqs.json", faqsSchema, (await import("@data/faqs.json")).default),
 );
-const loadGallery = once(async () =>
-  parse("data/gallery.json", gallerySchema, (await import("@data/gallery.json")).default),
+const loadTrustBadges = once(async () =>
+  parse("data/trust-badges.json", trustBadgesSchema, (await import("@data/trust-badges.json")).default),
+);
+const loadProcess = once(async () =>
+  parse("data/process.json", processSchema, (await import("@data/process.json")).default),
 );
 const loadStats = once(async () =>
   parse("data/stats.json", statsSchema, (await import("@data/stats.json")).default),
+);
+const loadPackages = once(async () =>
+  parse("data/packages.json", packagesSchema, (await import("@data/packages.json")).default),
+);
+const loadPayments = once(async () =>
+  parse("data/payments.json", paymentsSchema, (await import("@data/payments.json")).default),
+);
+const loadGallery = once(async () =>
+  parse("data/gallery.json", gallerySchema, (await import("@data/gallery.json")).default),
+);
+const loadAvailability = once(async () =>
+  parse("data/availability.json", availabilitySchema, (await import("@data/availability.json")).default),
+);
+const loadPosts = once(async () =>
+  parse("data/posts.json", postsSchema, (await import("@data/posts.json")).default),
 );
 
 /* -------------------------------------------------------------------------- */
@@ -143,35 +169,86 @@ export async function getService(slug: string): Promise<Service | undefined> {
   return (await loadServices()).find((s) => s.slug === slug);
 }
 
-export async function getTeam(): Promise<TeamMember[]> {
-  return loadTeam();
+/** Team members. `service` = only those who can be booked for that service slug. */
+export async function getTeam(filter: { service?: string } = {}): Promise<TeamMember[]> {
+  return (await loadTeam()).filter((m) => !filter.service || m.services.includes(filter.service));
 }
 
-export async function getTestimonials(): Promise<Testimonial[]> {
-  return loadTestimonials();
+export async function getTeamMember(slug: string): Promise<TeamMember | undefined> {
+  return (await loadTeam()).find((m) => m.slug === slug);
 }
 
-export async function getFaqs(): Promise<Faq[]> {
-  return loadFaqs();
+/** Reviews, optionally only those tagged with a service and/or team member slug. */
+export async function getTestimonials(filter: { service?: string; staff?: string } = {}): Promise<Testimonial[]> {
+  return (await loadTestimonials()).filter(
+    (t) => (!filter.service || t.service === filter.service) && (!filter.staff || t.staff === filter.staff),
+  );
 }
 
-export async function getGallery(): Promise<GalleryItem[]> {
-  return loadGallery();
+/** All FAQs, or (with a service slug) the ones tagged for that service. */
+export async function getFaqs(service?: string): Promise<Faq[]> {
+  const faqs = await loadFaqs();
+  return service ? faqs.filter((f) => f.services?.includes(service)) : faqs;
+}
+
+export async function getTrustBadges(): Promise<TrustBadge[]> {
+  return loadTrustBadges();
+}
+
+export async function getProcessSteps(): Promise<ProcessStep[]> {
+  return loadProcess();
 }
 
 export async function getStats(): Promise<Stat[]> {
   return loadStats();
 }
 
+/** Pricing packages / memberships (data/packages.json). */
+export async function getPackages(): Promise<Package[]> {
+  return loadPackages();
+}
+
+/** Insurance and payment options row (data/payments.json). */
+export async function getPaymentOptions(): Promise<PaymentOption[]> {
+  return loadPayments();
+}
+
+/** Results gallery. Filter by service slug. */
+export async function getGallery(filter: { service?: string } = {}): Promise<GalleryItem[]> {
+  return (await loadGallery()).filter((g) => !filter.service || g.service === filter.service);
+}
+
+/**
+ * Availability rules for the booking flow (data/availability.json). MOCK: the slot picker
+ * computes free slots in the browser from these rules (src/lib/booking.ts). A backend will
+ * return real free slots instead; keep this signature.
+ */
+export async function getAvailability(): Promise<Availability> {
+  return loadAvailability();
+}
+
+/** Blog posts, newest first. */
+export async function getPosts(): Promise<Post[]> {
+  return [...(await loadPosts())].sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export async function getPost(slug: string): Promise<Post | undefined> {
+  return (await loadPosts()).find((p) => p.slug === slug);
+}
+
 /** Collections whose items have a slug and can be fetched one by one. */
 type SluggedCollections = {
   services: Service;
+  team: TeamMember;
+  posts: Post;
 };
 
 const itemResolvers: {
   [C in keyof SluggedCollections]: (slug: string) => Promise<SluggedCollections[C] | undefined>;
 } = {
   services: getService,
+  team: getTeamMember,
+  posts: getPost,
 };
 
 /** Generic single-item lookup by slug. Returns undefined when not found. */

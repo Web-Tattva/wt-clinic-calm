@@ -13,7 +13,8 @@
         {
           "heading": "Information we collect",
           "list": [
-            "Details you give us through the contact form, phone, email or WhatsApp, such as your name, phone number, email address and message.",
+            "Details you give us through the booking or contact form, phone, email or WhatsApp, such as your name, phone number, email address, preferred appointment and any notes you add.",
+            "Health information you choose to share with us (for example in appointment notes). We use it only to prepare for and provide your care, and keep it confidential.",
             "Basic technical information sent by your browser, such as device type and pages visited, which our hosting provider may log for security and performance."
           ]
         },
@@ -84,15 +85,16 @@
           ]
         },
         {
-          "heading": "Bookings and quotes",
+          "heading": "Appointments and prices",
           "paragraphs": [
-            "Bookings are confirmed only when we confirm them by phone, WhatsApp or email. Quotes are valid for the period stated on the quote. Prices shown on the website are indicative and may change."
+            "An online booking is a request. It is confirmed when we confirm it by phone, WhatsApp or email. Prices shown on the website are indicative starting prices; your final treatment plan and cost are explained before any treatment begins.",
+            "Information on this website is general and is not a substitute for a consultation or professional advice."
           ]
         },
         {
           "heading": "Payments",
           "paragraphs": [
-            "Payment terms are shared with your quote or invoice. Applicable taxes are charged as per law."
+            "Payment is due at the clinic after each visit unless a treatment plan says otherwise. Applicable taxes are charged as per law."
           ]
         },
         {
@@ -133,13 +135,13 @@
         {
           "heading": "Cancellations",
           "paragraphs": [
-            "You can cancel or reschedule a booking free of charge by informing us in advance by phone, WhatsApp or email."
+            "You can cancel or reschedule an appointment free of charge by telling us at least 4 hours in advance by phone, WhatsApp or email."
           ]
         },
         {
           "heading": "Refunds",
           "paragraphs": [
-            "If you are not satisfied with a service, contact us within 7 days at {{contact.email}}. We will review your request and, where appropriate, redo the work or issue a full or partial refund.",
+            "Advance payments for packages or treatment plans are refunded for any sessions not yet used, minus the cost of materials already ordered for you. Contact us at {{contact.email}} to request a refund.",
             "Approved refunds are made to the original payment method, usually within 7 to 10 working days."
           ]
         },

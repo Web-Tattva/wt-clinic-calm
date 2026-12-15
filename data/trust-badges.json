@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "shield-check",
+    "title": "Sterile, sealed kits",
+    "detail": "Class B autoclave, opened in front of you"
+  },
+  {
+    "icon": "heart",
+    "title": "Gentle, unhurried care",
+    "detail": "Longer appointments, a 'stop' signal anytime"
+  },
+  {
+    "icon": "activity",
+    "title": "Low-radiation digital X-rays",
+    "detail": "Up to 80% less than film"
+  },
+  {
+    "icon": "receipt",
+    "title": "Clear prices upfront",
+    "detail": "Written estimate before treatment"
+  }
+]

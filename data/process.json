@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "calendar-check",
+    "title": "Book a slot",
+    "description": "Pick a treatment, a specialist and a time that suits you. It takes about a minute."
+  },
+  {
+    "icon": "coffee",
+    "title": "Settle in",
+    "description": "A quiet waiting room, a cup of herbal tea and almost no waiting."
+  },
+  {
+    "icon": "clipboard-check",
+    "title": "Understand your plan",
+    "description": "We explain what we see, the options and the cost before anything starts."
+  },
+  {
+    "icon": "smile",
+    "title": "Gentle treatment",
+    "description": "Comfortable care at your pace, and a follow-up call the next day."
+  }
+]

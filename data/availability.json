@@ -1,0 +1,109 @@
+{
+  "slotMinutes": 30,
+  "minNoticeHours": 2,
+  "horizonDays": 21,
+  "closedDates": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-26"
+  ],
+  "mockBusyRatio": 0.35,
+  "staff": [
+    {
+      "staff": "dr-ananya-rao",
+      "shifts": [
+        {
+          "days": [
+            "Mo",
+            "Tu",
+            "We",
+            "Th",
+            "Fr",
+            "Sa"
+          ],
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "days": [
+            "Mo",
+            "Tu",
+            "We",
+            "Th",
+            "Fr"
+          ],
+          "start": "16:00",
+          "end": "20:00"
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "staff": "dr-karthik-menon",
+      "shifts": [
+        {
+          "days": [
+            "Tu",
+            "Th",
+            "Sa"
+          ],
+          "start": "11:00",
+          "end": "19:00"
+        }
+      ],
+      "breaks": [
+        {
+          "start": "14:00",
+          "end": "15:00"
+        }
+      ]
+    },
+    {
+      "staff": "dr-sneha-kulkarni",
+      "shifts": [
+        {
+          "days": [
+            "Mo",
+            "We",
+            "Fr",
+            "Sa"
+          ],
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "days": [
+            "Su"
+          ],
+          "start": "10:00",
+          "end": "13:00"
+        }
+      ],
+      "breaks": []
+    },
+    {
+      "staff": "dr-imran-shaikh",
+      "shifts": [
+        {
+          "days": [
+            "Mo",
+            "Tu",
+            "We",
+            "Th",
+            "Fr"
+          ],
+          "start": "16:00",
+          "end": "20:00"
+        },
+        {
+          "days": [
+            "Sa"
+          ],
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "breaks": []
+    }
+  ]
+}

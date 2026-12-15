@@ -1,0 +1,38 @@
+[
+  {
+    "name": "UPI",
+    "kind": "payment",
+    "icon": "smartphone",
+    "sample": false
+  },
+  {
+    "name": "Credit & debit cards",
+    "kind": "payment",
+    "icon": "credit-card",
+    "sample": false
+  },
+  {
+    "name": "Cash",
+    "kind": "payment",
+    "icon": "banknote",
+    "sample": false
+  },
+  {
+    "name": "No-cost EMI above ₹20,000",
+    "kind": "finance",
+    "icon": "hand-coins",
+    "sample": true
+  },
+  {
+    "name": "Cashless with partner insurers & TPAs",
+    "kind": "insurance",
+    "icon": "shield-check",
+    "sample": true
+  },
+  {
+    "name": "Corporate health plans",
+    "kind": "insurance",
+    "icon": "briefcase",
+    "sample": true
+  }
+]

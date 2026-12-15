@@ -1,59 +1,227 @@
 [
   {
-    "slug": "consultation",
-    "title": "Consultation",
-    "summary": "A one-to-one session to understand your needs and recommend the right next step.",
+    "slug": "checkup-cleaning",
+    "title": "Check-up & cleaning",
+    "category": "General care",
+    "summary": "A thorough, unhurried check-up with gentle scaling and polishing, so small problems stay small.",
     "description": [
-      "Every engagement starts with a clear conversation. We listen, ask the right questions and explain your options in plain language.",
-      "You leave with a written summary and a transparent quote, with no obligation to continue."
+      "Your visit starts with a conversation, not a drill. We ask about any sensitivity, habits and worries, then check every tooth, your gums and your bite.",
+      "Gentle ultrasonic scaling removes tartar, and polishing leaves teeth smooth and fresh. If you are anxious, tell us: we go slowly and stop whenever you raise a hand."
     ],
-    "icon": "message",
-    "features": ["30–45 minute session", "Written summary", "Transparent quote"],
-    "price": "From ₹499",
-    "featured": true
-  },
-  {
-    "slug": "standard-service",
-    "title": "Standard service",
-    "summary": "Our most popular service, delivered by trained staff with quality checks at every step.",
-    "description": [
-      "Our standard service covers everything most customers need, delivered on schedule by a trained team.",
-      "We follow a simple checklist and share an update when the job is done."
-    ],
-    "icon": "wrench",
+    "icon": "stethoscope",
     "image": {
-      "src": "/images/placeholder-service.webp",
-      "alt": "Team member at work",
+      "src": "/images/services/service-checkup.webp",
+      "alt": "Dentist checking a patient's teeth with a mirror and probe",
       "width": 1200,
       "height": 800
     },
-    "features": ["Trained, verified staff", "Quality checklist", "Completion report"],
-    "price": "From ₹1,499",
+    "features": [
+      "Full mouth examination",
+      "Gentle ultrasonic scaling",
+      "Polishing and stain removal",
+      "Personal home-care advice",
+      "Digital X-ray if needed (charged separately)"
+    ],
+    "durationMinutes": 45,
+    "price": 900,
+    "priceFrom": false,
+    "bookable": true,
     "featured": true
   },
   {
-    "slug": "premium-care",
-    "title": "Premium care",
-    "summary": "Priority scheduling and extended support for customers who want the very best.",
+    "slug": "teeth-whitening",
+    "title": "Teeth whitening",
+    "category": "Cosmetic",
+    "summary": "Safe in-clinic whitening that lifts stains from tea, coffee and time, with sensitivity care built in.",
     "description": [
-      "Premium care adds priority time slots, a dedicated coordinator and extended follow-up support.",
-      "Ideal for busy households and businesses that cannot afford delays."
+      "We first check that whitening is right for you: fillings, crowns and sensitive teeth do not whiten the same way, and we tell you honestly what to expect.",
+      "The session uses a professional whitening gel with gum protection. Most people see a clear change in one visit; a take-home kit keeps the result going."
     ],
     "icon": "sparkles",
-    "features": ["Priority scheduling", "Dedicated coordinator", "Extended follow-up"],
-    "price": "From ₹2,999",
+    "image": {
+      "src": "/images/services/service-whitening.webp",
+      "alt": "Close-up of a bright, white smile",
+      "width": 1200,
+      "height": 800
+    },
+    "features": [
+      "Shade check before and after",
+      "Gum protection during treatment",
+      "Desensitising care",
+      "Take-home maintenance kit"
+    ],
+    "durationMinutes": 60,
+    "price": 6500,
+    "priceFrom": true,
+    "bookable": true,
     "featured": true
   },
   {
-    "slug": "annual-plan",
-    "title": "Annual plan",
-    "summary": "Regular scheduled visits all year round at a discounted package price.",
+    "slug": "clear-aligners",
+    "title": "Clear aligners",
+    "category": "Orthodontics",
+    "summary": "Nearly invisible aligners that straighten teeth gradually, planned with a 3D scan of your smile.",
     "description": [
-      "Set it and forget it. We schedule regular visits through the year and remind you before each one.",
-      "Annual plans include discounted pricing and priority support."
+      "Clear aligners are thin, removable trays that move teeth a little at a time. You can take them out to eat and brush, and most people around you will not notice them.",
+      "At your consultation we scan your teeth and show you a 3D preview of the planned movement before you decide anything."
     ],
-    "icon": "calendar",
-    "features": ["Scheduled visits", "Reminders before each visit", "Package discount"],
+    "icon": "smile",
+    "image": {
+      "src": "/images/services/service-aligners.webp",
+      "alt": "Hands holding clear dental aligners and their case",
+      "width": 1200,
+      "height": 800
+    },
+    "features": [
+      "3D digital scan, no messy moulds",
+      "Preview of your planned result",
+      "Check-ins every 6 to 8 weeks",
+      "Retainers included"
+    ],
+    "durationMinutes": 30,
+    "price": 65000,
+    "priceFrom": true,
+    "bookable": true,
+    "featured": true
+  },
+  {
+    "slug": "braces",
+    "title": "Braces",
+    "category": "Orthodontics",
+    "summary": "Metal or tooth-coloured ceramic braces for children and adults, with comfortable modern brackets.",
+    "description": [
+      "Braces remain the most predictable way to correct crowded, spaced or misaligned teeth, especially for complex bites.",
+      "We explain the options side by side (metal, ceramic, aligners) with costs and timelines, so you can choose what suits you."
+    ],
+    "icon": "smile",
+    "image": {
+      "src": "/images/services/service-braces.webp",
+      "alt": "Dental model showing teeth with braces",
+      "width": 1200,
+      "height": 800
+    },
+    "features": [
+      "Metal and ceramic options",
+      "Monthly adjustment visits",
+      "Orthodontic X-ray and records",
+      "Retainers after treatment"
+    ],
+    "durationMinutes": 30,
+    "price": 35000,
+    "priceFrom": true,
+    "bookable": true,
+    "featured": false
+  },
+  {
+    "slug": "root-canal",
+    "title": "Gentle root canal",
+    "category": "Restorative",
+    "summary": "Pain-relieving root canal treatment, usually in a single sitting, with rotary instruments and good numbing.",
+    "description": [
+      "A root canal removes infected or inflamed pulp from inside a tooth, cleans the canals and seals them. It relieves pain and saves the natural tooth.",
+      "We take time over numbing and check in with you throughout. Most treatments are finished in one visit; a crown is often advised afterwards to protect the tooth."
+    ],
+    "icon": "shield-check",
+    "image": {
+      "src": "/images/services/service-root-canal.webp",
+      "alt": "Dentist in a mask treating a patient",
+      "width": 1200,
+      "height": 800
+    },
+    "features": [
+      "Effective local anaesthesia",
+      "Rotary instruments for comfort",
+      "Single-sitting in most cases",
+      "Follow-up check included"
+    ],
+    "durationMinutes": 90,
+    "price": 4500,
+    "priceFrom": true,
+    "bookable": true,
+    "featured": true
+  },
+  {
+    "slug": "dental-implants",
+    "title": "Dental implants",
+    "category": "Restorative",
+    "summary": "A fixed, natural-looking replacement for missing teeth, planned with 3D imaging.",
+    "description": [
+      "An implant is a small titanium post placed in the jaw that acts like a natural root. A custom crown on top looks and feels like your own tooth.",
+      "We plan every implant with a 3D scan, explain each step and the healing time, and share a written cost estimate before you begin."
+    ],
+    "icon": "award",
+    "image": {
+      "src": "/images/services/service-implants.webp",
+      "alt": "Gloved hand holding a dental implant with a crown",
+      "width": 1200,
+      "height": 800
+    },
+    "features": [
+      "3D CBCT-based planning",
+      "Written estimate before treatment",
+      "Temporary tooth while healing",
+      "Lifetime care advice"
+    ],
+    "durationMinutes": 60,
+    "price": 28000,
+    "priceFrom": true,
+    "bookable": true,
+    "featured": true
+  },
+  {
+    "slug": "kids-dentistry",
+    "title": "Kids' dentistry",
+    "category": "Children",
+    "summary": "Friendly first visits, fluoride care and sealants, at a pace that keeps little ones comfortable.",
+    "description": [
+      "Children's appointments are short, playful and unhurried. We explain every instrument with a show-and-tell before we use it.",
+      "We focus on prevention: fluoride varnish, pit-and-fissure sealants and simple brushing routines that parents can keep up at home."
+    ],
+    "icon": "baby",
+    "image": {
+      "src": "/images/services/service-kids.webp",
+      "alt": "Dentist gently examining a young boy's teeth",
+      "width": 1200,
+      "height": 800
+    },
+    "features": [
+      "First visit from age 1",
+      "Fluoride varnish and sealants",
+      "Habit counselling (thumb sucking, bottle)",
+      "Parents stay in the room"
+    ],
+    "durationMinutes": 30,
+    "price": 600,
+    "priceFrom": false,
+    "bookable": true,
+    "featured": true
+  },
+  {
+    "slug": "crowns-veneers",
+    "title": "Crowns & veneers",
+    "category": "Cosmetic",
+    "summary": "Natural-looking ceramic crowns and veneers to repair, protect or reshape teeth.",
+    "description": [
+      "Crowns cover and protect weak or heavily filled teeth. Veneers are thin shells bonded to the front of teeth to change their shape or colour.",
+      "We use digital shade matching and show you a mock-up before the final restoration, so there are no surprises."
+    ],
+    "icon": "star",
+    "image": {
+      "src": "/images/services/service-crowns.webp",
+      "alt": "Dentist explaining a dental model",
+      "width": 1200,
+      "height": 800
+    },
+    "features": [
+      "Digital shade matching",
+      "Mock-up before final fitting",
+      "Metal-free ceramic options",
+      "Warranty on lab work"
+    ],
+    "durationMinutes": 60,
+    "price": 7000,
+    "priceFrom": true,
+    "bookable": true,
     "featured": false
   }
 ]
